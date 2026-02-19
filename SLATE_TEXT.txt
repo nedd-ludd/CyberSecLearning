@@ -1,0 +1,227 @@
+1. Core infrastructure security (high-value for junior roles)
+
+These are areas you are very likely to touch in a real job, even at junior level.
+
+1. Network segmentation & VLANs
+
+Why it matters
+Firewalls do not exist in isolation. Segmentation is how they actually reduce risk.
+
+Deep dive ideas
+
+What VLANs are and how they differ from subnets
+
+Where routing happens vs where firewalling happens
+
+Internal firewalls vs perimeter firewalls
+
+Flat networks vs segmented networks
+
+Project idea
+
+Design a small office network diagram:
+
+User VLAN
+
+Server VLAN
+
+Management VLAN
+
+Internet edge firewall
+
+Explain which traffic should be allowed and why
+
+2. VPNs and remote access security
+
+Why it matters
+Almost every organisation has remote access. Firewalls often terminate VPNs.
+
+Deep dive ideas
+
+Site-to-site vs remote access VPNs
+
+IPSec vs SSL VPNs
+
+Authentication (certs vs usernames)
+
+Split tunnelling vs full tunnelling
+
+Project idea
+
+Write a comparison document:
+
+“How a remote worker securely accesses an internal network”
+
+Include risks and misconfigurations
+
+3. DNS and its security implications
+
+Why it matters
+DNS appears in almost every firewall log and attack chain.
+
+Deep dive ideas
+
+How DNS actually works
+
+Why attackers abuse DNS
+
+DNS tunnelling
+
+Blocking malicious domains at the firewall
+
+Project idea
+
+Analyse sample firewall or DNS logs
+
+Identify suspicious DNS behaviour
+
+2. Security operations & monitoring (SOC-relevant)
+
+This is where many Level 3 courses are weakest.
+
+4. Log analysis as a skill
+
+Why it matters
+You will almost certainly be asked to review logs as a junior.
+
+Deep dive ideas
+
+What firewall logs look like
+
+What “normal” vs “abnormal” traffic looks like
+
+Common log fields (source IP, destination IP, action, rule)
+
+Project idea
+
+Create a mock firewall log
+
+Annotate it line by line explaining what is happening
+
+Identify which entries would be escalated
+
+5. Incident response basics
+
+Why it matters
+Firewalls often provide the first clue that something is wrong.
+
+Deep dive ideas
+
+What an incident actually is
+
+Detection vs response
+
+Containment vs eradication
+
+Why juniors don’t “fix everything” themselves
+
+Project idea
+
+Write a short incident response walkthrough:
+
+“Firewall alerts indicate repeated RDP attempts—what happens next?”
+
+3. Identity, access, and modern security (often under-taught)
+6. Identity and access management (IAM)
+
+Why it matters
+Modern security is increasingly identity-driven, not network-driven.
+
+Deep dive ideas
+
+Users vs service accounts
+
+Role-based access control (RBAC)
+
+Least privilege
+
+Why identity matters more than IP addresses in the cloud
+
+Project idea
+
+Map firewall rules to identities:
+
+“Who should be allowed to access what, and why?”
+
+7. Zero Trust (conceptual, not buzzword-level)
+
+Why it matters
+Zero Trust explains why internal firewalls and segmentation exist.
+
+Deep dive ideas
+
+What Zero Trust actually means
+
+Why internal networks are not trusted
+
+How firewalls, IAM, and monitoring fit together
+
+Project idea
+
+Rewrite your firewall document through a Zero Trust lens
+
+4. Attacker perspective (controlled and defensive)
+8. Reconnaissance and scanning (theory, not exploitation)
+
+Why it matters
+Understanding attackers makes defensive controls make sense.
+
+Deep dive ideas
+
+What port scanning is
+
+Why it’s often blocked
+
+What information attackers gain from scanning
+
+Project idea
+
+Explain how a firewall detects and blocks scans
+
+No tools required—purely conceptual
+
+9. Common misconfigurations
+
+Why it matters
+Most breaches are not zero-days.
+
+Deep dive ideas
+
+Any-any rules
+
+Forgotten temporary rules
+
+Disabled inspection
+
+Poor rule ordering
+
+Project idea
+
+Create a “bad firewall configuration” example and explain why it’s dangerous
+
+5. Practical home-lab–friendly ideas
+
+You do not need expensive equipment.
+
+10. Virtual lab documentation
+
+Document how you would deploy:
+
+A virtual firewall
+
+A small segmented network
+
+Even diagrams + explanations are valuable
+
+11. Vendor documentation literacy
+
+Why it matters
+Real jobs require reading docs, not just knowing concepts.
+
+Project idea
+
+Pick one firewall vendor
+
+Read one official guide
+
+Summarise it in your own words
